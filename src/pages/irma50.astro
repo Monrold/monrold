@@ -15,19 +15,19 @@ import "@fontsource/cormorant-garamond/500-italic.css";
 import "@fontsource/pinyon-script/400.css";
 
 // ---------------------------------------------------------------------
-// DATOS DEL EVENTO — reemplazar lo que diga POR CONFIRMAR
+// DATOS DEL EVENTO
 // ---------------------------------------------------------------------
 const POR_CONFIRMAR = "Por confirmar";
 const evento = {
-  diaSemana: "",              // ej. "Sábado"
-  fecha: POR_CONFIRMAR,       // ej. "19 de diciembre"
-  hora: POR_CONFIRMAR,        // ej. "2:00 p.m."
-  lugar: POR_CONFIRMAR,       // ej. "Casa de Irma"
+  diaSemana: "Sábado",
+  fecha: "19 de diciembre",
+  hora: "3:30 p.m.",
+  lugar: "Salón Magisterio",
   direccion: "",              // ej. "Calle ..., Colonia, Municipio"
-  iso: "",                    // ej. "2026-12-19T14:00:00-06:00" (activa la cuenta regresiva)
+  iso: "2026-12-19T15:30:00-06:00", // activa la cuenta regresiva
 };
 // Link de Google Maps (si queda vacío se busca la dirección)
-const mapsLink = "";
+const mapsLink = "https://maps.app.goo.gl/CCUdPNra7K6aSTqH8";
 const mapsUrl =
   mapsLink ||
   (evento.direccion
@@ -60,9 +60,9 @@ const sparks = Array.from({ length: 22 }, () => ({
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#1f3b31" />
   <title>{titulo}</title>
-  <meta name="description" content="Te invitamos a celebrar los 50 años de Irma Sánchez en una reunión íntima." />
+  <meta name="description" content="Te invitamos a celebrar los 50 años de Irma Sánchez. Sábado 19 de diciembre, 3:30 p.m., Salón Magisterio." />
   <meta property="og:title" content={titulo} />
-  <meta property="og:description" content="Una reunión íntima para celebrar medio siglo de vida. Toca para abrir tu invitación." />
+  <meta property="og:description" content="Sábado 19 de diciembre · 3:30 p.m. · Salón Magisterio" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={`${SITE}/irma50`} />
   <meta property="og:image" content={ogImage} />
