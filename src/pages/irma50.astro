@@ -36,6 +36,11 @@ const mapsUrl =
 
 const pc = (v: string) => v === POR_CONFIRMAR;
 
+// Confirmación por WhatsApp
+const whatsappUrl =
+  "https://wa.me/527713284828?text=" +
+  encodeURIComponent("¡Hola! Confirmo mi asistencia a los 50 años de Irma el sábado 19 de diciembre 🎉");
+
 // Dominio público del sitio (para la og:image de WhatsApp)
 const SITE = "https://monrold.pages.dev";
 const ogImage = `${SITE}/irma50/og-irma50.jpg`;
@@ -196,6 +201,17 @@ const sparks = Array.from({ length: 22 }, () => ({
             </div>
           </div>
         )}
+      </section>
+
+      <!-- Confirmación -->
+      <section class="confirmar">
+        <div class="divider r" aria-hidden="true"><svg viewBox="0 0 200 20"><use href="#div" /></svg></div>
+        <h2 class="titulo r">Confirma tu asistencia</h2>
+        <p class="conf-txt r">Por ser una reunión pequeña, te pedimos de favor confirmar tu asistencia.</p>
+        <a class="btn btn-wa r" href={whatsappUrl} target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1.1L4 20z" /><path d="M9 9.2c0 2.6 2.2 5 4.9 5.4l1.1-1.2-1.6-.8-.7.7c-.9-.4-1.7-1.2-2.1-2.1l.7-.7-.8-1.6L9.2 9z" /></svg>
+          Confirmar por WhatsApp
+        </a>
       </section>
 
       <!-- Cierre -->
@@ -586,6 +602,14 @@ const sparks = Array.from({ length: 22 }, () => ({
     .cuenta-n div { width: 66px; padding: 10px 0; border: 1px solid rgba(196, 160, 90, .55); }
     .cuenta-n b { display: block; font-family: "Cinzel", serif; font-weight: 400; font-size: 26px; color: var(--esm); }
     .cuenta-n span { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--oro-osc); }
+
+    /* Confirmación */
+    .confirmar { padding: 0 24px 30px !important; }
+    .confirmar .divider { margin: 0 auto 34px; }
+    .confirmar .titulo { margin-bottom: 14px; }
+    .conf-txt { font-size: 20px; line-height: 1.5; max-width: 310px; margin: 0 auto; }
+    .confirmar .titulo { font-size: 18px; letter-spacing: .2em; }
+    .btn-wa { margin-top: 26px; white-space: nowrap; letter-spacing: .12em; padding: 15px 26px; }
 
     /* Cierre */
     .cierre { padding: 50px 28px 90px !important; }
