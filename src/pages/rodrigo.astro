@@ -34,7 +34,7 @@ const niveles = [
     arte: "caminos",
     parrafos: [
       "A veces la vida te junta con alguien por caminos medio raros. A nosotros nos presentó un amigo que ya no está en la partida…",
-      "pero de esa historia me quedé con lo mejor: contigo.",
+      "pero de ahí salió algo que sí se quedó: nuestra amistad.",
     ],
   },
   {
@@ -44,25 +44,6 @@ const niveles = [
     parrafos: [
       "Nuestra amistad empezó así: con un control en la mano. Retas, desveladas y el clásico «una más y ya» que nunca era la última.",
       "Sin darnos cuenta, ya no era solo jugar: era pasarla bien con un amigo.",
-    ],
-  },
-  {
-    num: "III",
-    titulo: "Siempre Protoss",
-    arte: "aiur",
-    parrafos: [
-      "Últimamente nuestras partidas tienen un clásico: tú, siempre Protoss. Siempre. Como si no existiera otra opción.",
-      "Ya me sé de memoria cuando llegan tus soldaditos gritando a todo pulmón:",
-    ],
-    grito: "¡Mi vida por Aiur!",
-  },
-  {
-    num: "IV",
-    titulo: "Subimos de nivel",
-    arte: "nivel",
-    parrafos: [
-      "Últimamente hemos platicado más y nos hemos acercado más, y la neta eso vale más que cualquier logro.",
-      "Hay amistades que se planean y otras que simplemente pasan. La nuestra pasó, y qué bueno.",
     ],
   },
 ];
@@ -80,11 +61,6 @@ const boda = {
   lugar: "Finca Buena Ventura",
   ciudad: "Huasca de Ocampo, Hidalgo",
 };
-
-// Al aceptar se abre WhatsApp con este mensaje
-const whatsappUrl =
-  "https://wa.me/527713011118?text=" +
-  encodeURIComponent("¡Mi vida por la barra! 🥂 Misión aceptada: cuenta conmigo como padrino de alcohol. — Rodrigo");
 
 const SITE = "https://monrold.pages.dev";
 const ogImage = `${SITE}/rodrigo/og-rodrigo.jpg`;
@@ -319,7 +295,6 @@ const letras = (t: string) => [...t].map((c, i) => ({ c: c === " " ? " " : c, i
       <p class="win-cry">«¡Mi vida por la barra!»</p>
       <p class="win-text">Gracias por aceptar. No sabes el gusto que nos da que estés ahí ese día. Nos vemos en la boda… y después, otra reta (y sí, ya sabemos que vas a elegir Protoss).</p>
       <p class="win-sign">Susana &amp; Luis</p>
-      <a class="wa" href={whatsappUrl} target="_blank" rel="noopener">Avisarle a Luis</a>
       <button class="replay" id="replay" type="button">Volver a empezar</button>
     </section>
 
