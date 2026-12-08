@@ -25,7 +25,7 @@ const nombre = "Rodrigo";
 
 // Mismo texto que la tarjeta impresa
 const intro =
-  "Empezamos como compañeros de partida y, sin darnos cuenta, te volviste de los amigos que se quedan. Ahora queremos que estés en el nivel más importante.";
+  "Empezamos como compañeros de partida y, sin darme cuenta, te volviste de los amigos que se quedan. Ahora queremos que estés en el nivel más importante.";
 
 const niveles = [
   {
@@ -194,7 +194,6 @@ const letras = (t: string) => [...t].map((c, i) => ({ c: c === " " ? " " : c, i
                   <circle class="ln gold" cx="76" cy="36" r="3.5" /><circle class="ln gold btn-b" cx="86" cy="45" r="3.5" />
                 </g>
               </g>
-              <path class="ln faint heart" d="M130 30c-4-8-16-6-14 3 1 6 14 13 14 13s13-7 14-13c2-9-10-11-14-3z" />
             </svg>
           )}
         </div>
@@ -261,7 +260,7 @@ const letras = (t: string) => [...t].map((c, i) => ({ c: c === " " ? " " : c, i
       <p class="win-pre">¡Salud,</p>
       <h2 class="win-name">{nombre}!</h2>
       <p class="win-cry">«¡Mi vida por la barra!»</p>
-      <p class="win-text">Gracias por aceptar. No sabes el gusto que nos da que estés ahí ese día. Nos vemos en la boda… y después, otra reta (y sí, ya sabemos que vas a elegir Protoss).</p>
+      <p class="win-text">Gracias por aceptar. No sabes el gusto que nos da que estés ahí ese día. Nos vemos en la boda… y después, otra reta.</p>
       <p class="win-sign">Susana &amp; Luis</p>
       <button class="replay" id="replay" type="button">Volver a empezar</button>
     </section>
